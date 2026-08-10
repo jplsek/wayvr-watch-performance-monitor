@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=WayVR Watch Performance Monitor
+Comment=Displays performance metrics for the WayVR watch
+Exec=wayvr-watch-performance-monitor
+TryExec=wayvr-watch-performance-monitor
+Icon=wayvr
+Terminal=false
+Categories=Utility;X-WiVRn-VR;
+X-XR-Plugin=true
+X-XR-Plugin-Exec=wayvr-watch-performance-monitor
+X-XR-Plugin-Execution-Time=after-start

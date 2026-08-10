@@ -1,0 +1,21 @@
+[package]
+name = "wayvr-watch-performance-monitor"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+description = "A standalone performance monitor for the WayVR watch"
+
+[dependencies]
+wayvr-ipc = { path = "../wayvr/wayvr-ipc" }
+
+anyhow = "1.0.100"
+libc = "0.2.178"
+log = "0.4.29"
+smol = "2.0.2"
+
+env_logger = "0.11.11"
+libmonado = {
+  git = "https://github.com/wayvr-org/libmonado-rs.git",
+  rev = "6f66b26930c24a8a2fc57ddcd85704784894c750"
+}
+prost = "0.14.4"
