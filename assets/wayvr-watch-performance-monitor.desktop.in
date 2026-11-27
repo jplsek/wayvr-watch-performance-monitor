@@ -1,8 +1,8 @@
 [Desktop Entry]
 Version=1.0
 Type=Application
-Name=WayVR Watch Performance Monitor
-Comment=Displays performance metrics for the WayVR watch
+Name=WayVR Performance Monitor
+Comment=Displays performance metrics in a WayVR custom overlay
 Exec=@BINARY@
 TryExec=@BINARY@
 Icon=wayvr

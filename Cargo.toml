@@ -3,10 +3,13 @@ name = "wayvr-watch-performance-monitor"
 version = "0.1.0"
 edition = "2024"
 license = "GPL-3.0-only"
-description = "A standalone performance monitor for the WayVR watch"
+description = "A standalone performance monitor for WayVR custom overlays"
 
 [dependencies]
-wayvr-ipc = { path = "../wayvr/wayvr-ipc" }
+wayvr-ipc = {
+  git = "https://github.com/wayvr-org/wayvr.git",
+  rev = "b56b4f203f2f8a7a34614ccc09d6b94021ea03fc"
+}
 
 anyhow = "1.0.100"
 libc = "0.2.178"

@@ -94,4 +94,4 @@ fi
 printf 'Monitor restarted (PID %s).\n' "$monitor_pid"
 printf 'Metrics file: %s\n' "$metrics_file"
 printf 'Log file: %s\n' "$log_file"
-printf 'The performance panel is always visible on the watch.\n'
+printf 'Enable performance-monitor in WayVR Settings > Overlays > Custom Overlays.\n'
