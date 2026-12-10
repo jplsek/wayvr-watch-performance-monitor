@@ -8,7 +8,7 @@ description = "A standalone performance monitor for WayVR custom overlays"
 [dependencies]
 wayvr-ipc = {
   git = "https://github.com/wayvr-org/wayvr.git",
-  rev = "b56b4f203f2f8a7a34614ccc09d6b94021ea03fc"
+  tag = "v26.12.0"
 }
 
 anyhow = "1.0.100"

@@ -12,7 +12,7 @@ The sidecar reports:
 
 ## Install
 
-**A running development build of WayVR is currently required.** Use [WayVR at `b56b4f20`](https://github.com/wayvr-org/wayvr/commit/b56b4f203f2f8a7a34614ccc09d6b94021ea03fc) or another build with the Custom Overlays settings and IPC protocol 6. The latest tagged release, `v26.8.0`, is not compatible. This requirement will go away once a tagged release ships both.
+Use [WayVR `v26.12.0`](https://github.com/wayvr-org/wayvr/releases/tag/v26.12.0). This release includes Custom Overlays and IPC protocol 6. Cargo fetches `wayvr-ipc` from that tag; you don't need a development build or a local WayVR source checkout.
 
 ```sh
 cargo install --path . --locked
@@ -28,6 +28,13 @@ install -Dm644 assets/performance-monitor/panel.xml \
 2. In WayVR, open **Settings → Overlays → Custom Overlays** and enable `performance-monitor`.
 3. Show the panel from the watch's overlay buttons. If the watch shows sets instead, turn off **Sets on watch** in the same settings tab.
 4. To keep the panel beside your wrist, open **Edit Mode → Positioning** on the panel, choose the left or right hand, and place and resize it next to the watch.
+
+WayVR `v26.12.0` doesn't save the Custom Overlays toggle across restarts. To load the monitor overlay at startup, add `performance-monitor` to your existing `custom_panels` list, or create `${XDG_CONFIG_HOME:-$HOME/.config}/wayvr/conf.d/performance-monitor.yaml` if you don't already have a list:
+
+```yaml
+custom_panels:
+  - performance-monitor
+```
 
 **Upgrading from the old watch layout?** The installer leaves `theme/gui/watch.xml` untouched. If that file came from this project, move it out of `theme/gui` (or restore your original layout), then restart WayVR. The new sidecar only updates the custom overlay.
 
